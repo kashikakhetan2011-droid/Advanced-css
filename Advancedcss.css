@@ -1,0 +1,62 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: black;
+    color: rgb(255, 0, 217);
+}
+
+h1{
+    color:deeppink; 
+}
+
+/*Attribute Selector*/
+a{
+    color: fuchsia;
+    text-decoration: none;
+}
+
+a:hover {
+    color:rgb(255, 0, 0);
+}
+
+/* Child Selector */
+ul > li {
+    font-weight: bold;
+}
+
+/*Sibling Selector*/
+h1 + p {
+    background-color: rgb(0, 200, 255);
+    padding: 10px;
+    border-radius: 5px;
+}
+
+/*:hover Pseudo-class*/
+ul li:hover{
+    color:crimson;
+}
+
+/*:nth-child Pseudo-class*/
+ul li:nth-child(3){
+    background-color: rgb(0, 4, 255);
+}
+
+/*:not (selector) Pseudo-class*/
+p:not(:first-of-type){
+    text-decoration: underline;
+}
+
+/*::before Pseudo-element*/
+ul li::before {
+    content: "❤️";
+}
+
+/*::after Pseudo-element*/
+ul li::after {
+    content: "❤️";
+}
+
+/*::first letter Pseudo-element*/
+p::first-letter {
+    font-size: 200%;
+    color: magenta;
+}
